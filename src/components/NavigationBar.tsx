@@ -93,7 +93,7 @@ const NavigationBar = () => {
           <div className="flex items-center gap-4">
             <a
               href="#contact"
-              className="hidden md:inline-flex border border-[#D4AF37]/50 rounded-none px-7 py-2.5 font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4AF37] transition-all duration-400 hover:bg-[#D4AF37] hover:text-[#010101] hover:border-[#D4AF37]"
+              className="hidden md:inline-flex border border-[#e091a3]/50 rounded-none px-7 py-2.5 font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.25em] text-[#e091a3] transition-all duration-400 hover:bg-[#e091a3] hover:text-[#010101] hover:border-[#e091a3]"
             >
               Book a Fitting
             </a>
