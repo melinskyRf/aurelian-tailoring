@@ -34,15 +34,15 @@ const TestimonialsSection = () => {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.fromTo(headingRef.current,
-        { opacity: 0, y: 50 },
+        { opacity: 0, y: 40 },
         { opacity: 1, y: 0, duration: 1, scrollTrigger: { trigger: headingRef.current, start: "top 80%" } }
       );
 
       cardsRef.current.forEach((card, i) => {
         gsap.fromTo(card,
-          { opacity: 0, y: 50, x: i % 2 === 0 ? -30 : 30 },
+          { opacity: 0, y: 40, x: i === 0 ? -20 : i === 2 ? 20 : 0 },
           {
-            opacity: 1, y: 0, x: 0, duration: 0.8, delay: i * 0.2,
+            opacity: 1, y: 0, x: 0, duration: 0.7, delay: i * 0.15,
             scrollTrigger: { trigger: card, start: "top 85%" },
           }
         );
@@ -56,33 +56,33 @@ const TestimonialsSection = () => {
     <section ref={sectionRef} className="relative py-32 md:py-48 bg-background">
       <div className="container mx-auto px-6">
         <div ref={headingRef} className="mb-20 text-center opacity-0">
-          <p className="font-sans-luxury text-xs font-medium uppercase tracking-[0.4em] text-primary mb-4">
+          <p className="font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.5em] text-primary mb-4">
             Testimonials
           </p>
-          <div className="luxury-divider mx-auto mb-8" />
+          <div className="luxury-divider-wide mx-auto mb-8" />
           <h2 className="font-display text-4xl font-light tracking-wide text-foreground md:text-6xl">
-            Words of <span className="italic text-gold-gradient">Distinction</span>
+            Words of <span className="italic text-brand-gradient">Distinction</span>
           </h2>
         </div>
 
-        <div className="grid gap-8 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-3">
           {testimonials.map((t, i) => (
             <div
               key={t.name}
               ref={(el) => { if (el) cardsRef.current[i] = el; }}
-              className="border border-border bg-card p-10 opacity-0 transition-all duration-500 hover:border-primary/30 hover:shadow-gold"
+              className="glass-card p-10 opacity-0 transition-all duration-500 hover:border-primary/20 hover:shadow-wine"
             >
               <div className="flex gap-1 mb-6">
                 {Array.from({ length: t.rating }).map((_, j) => (
-                  <Star key={j} className="h-4 w-4 fill-primary text-primary" />
+                  <Star key={j} className="h-3.5 w-3.5 fill-primary text-primary" />
                 ))}
               </div>
-              <p className="font-body text-lg italic leading-relaxed text-secondary-foreground mb-8">
+              <p className="font-body text-lg italic leading-relaxed text-secondary-foreground mb-10">
                 "{t.text}"
               </p>
-              <div className="border-t border-border pt-6">
-                <p className="font-display text-base tracking-wide text-foreground">{t.name}</p>
-                <p className="font-sans-luxury text-[10px] uppercase tracking-[0.3em] text-muted-foreground mt-1">
+              <div className="border-t border-border/50 pt-6">
+                <p className="font-display text-sm tracking-wider text-foreground">{t.name}</p>
+                <p className="font-sans-luxury text-[9px] uppercase tracking-[0.3em] text-muted-foreground mt-1.5">
                   {t.role}
                 </p>
               </div>

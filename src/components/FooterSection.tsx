@@ -1,27 +1,41 @@
-import { Instagram, Facebook, Twitter } from "lucide-react";
+import { Instagram, Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react";
 
 const FooterSection = () => {
   return (
-    <footer className="border-t border-border bg-charcoal-dark py-20">
-      <div className="container mx-auto px-6">
-        <div className="grid gap-12 md:grid-cols-4">
-          <div>
-            <h3 className="font-display text-2xl tracking-[0.15em] text-foreground mb-6">
-              MAISON <span className="text-gold-gradient">NOIR</span>
+    <footer className="border-t border-border/50 bg-charcoal-dark">
+      {/* Main footer */}
+      <div className="container mx-auto px-6 py-20">
+        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+          {/* Brand */}
+          <div className="lg:col-span-1">
+            <h3 className="font-display text-xl tracking-[0.2em] text-foreground mb-4">
+              MAISON <span className="text-brand-gradient font-medium">NOIR</span>
             </h3>
-            <p className="font-body text-sm leading-relaxed text-muted-foreground">
-              Crafting exceptional suits for the modern gentleman since 1987.
+            <p className="font-body text-sm leading-relaxed text-muted-foreground max-w-xs">
+              Crafting exceptional suits for the modern gentleman since 1987. Where tradition meets contemporary elegance.
             </p>
+            <div className="mt-6 flex gap-3">
+              {[Instagram, Facebook, Twitter].map((Icon, i) => (
+                <a
+                  key={i}
+                  href="#"
+                  className="flex h-9 w-9 items-center justify-center border border-border/50 text-muted-foreground transition-all duration-300 hover:border-primary/50 hover:text-primary"
+                >
+                  <Icon className="h-3.5 w-3.5" />
+                </a>
+              ))}
+            </div>
           </div>
 
+          {/* Quick Links */}
           <div>
-            <h4 className="font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.3em] text-primary mb-6">
+            <h4 className="font-sans-luxury text-[9px] font-semibold uppercase tracking-[0.4em] text-silver-dark mb-6">
               Collections
             </h4>
             <ul className="space-y-3">
-              {["Business", "Wedding", "Classic", "Modern"].map((item) => (
+              {["Business", "Wedding", "Classic", "Modern", "Bespoke"].map((item) => (
                 <li key={item}>
-                  <a href="#" className="font-body text-sm text-muted-foreground transition-colors hover:text-primary">
+                  <a href="#" className="font-body text-sm text-muted-foreground transition-colors duration-300 hover:text-primary">
                     {item}
                   </a>
                 </li>
@@ -29,53 +43,62 @@ const FooterSection = () => {
             </ul>
           </div>
 
+          {/* Contact */}
           <div>
-            <h4 className="font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.3em] text-primary mb-6">
-              Contact
+            <h4 className="font-sans-luxury text-[9px] font-semibold uppercase tracking-[0.4em] text-silver-dark mb-6">
+              Visit Us
             </h4>
-            <ul className="space-y-3 font-body text-sm text-muted-foreground">
-              <li>Fifth Avenue, New York</li>
-              <li>+1 (212) 555-0187</li>
-              <li>atelier@maisonnoir.com</li>
+            <ul className="space-y-4">
+              <li className="flex items-start gap-3">
+                <MapPin className="h-3.5 w-3.5 text-primary mt-1 shrink-0" />
+                <span className="font-body text-sm text-muted-foreground">745 Fifth Avenue<br />New York, NY 10151</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone className="h-3.5 w-3.5 text-primary shrink-0" />
+                <span className="font-body text-sm text-muted-foreground">+1 (212) 555-0187</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="h-3.5 w-3.5 text-primary shrink-0" />
+                <span className="font-body text-sm text-muted-foreground">atelier@maisonnoir.com</span>
+              </li>
             </ul>
           </div>
 
+          {/* Newsletter */}
           <div>
-            <h4 className="font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.3em] text-primary mb-6">
+            <h4 className="font-sans-luxury text-[9px] font-semibold uppercase tracking-[0.4em] text-silver-dark mb-6">
               Newsletter
             </h4>
-            <p className="font-body text-sm text-muted-foreground mb-4">
-              Exclusive updates and private collections.
+            <p className="font-body text-sm text-muted-foreground mb-5">
+              Exclusive updates, private collections & event invitations.
             </p>
             <div className="flex">
               <input
                 type="email"
                 placeholder="Your email"
-                className="flex-1 border border-border bg-background px-4 py-3 font-sans-luxury text-xs text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none"
+                className="flex-1 border border-border bg-background/50 px-4 py-3 font-sans-luxury text-[10px] tracking-wider text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none transition-colors"
               />
-              <button className="bg-primary px-6 py-3 font-sans-luxury text-[10px] uppercase tracking-wider text-primary-foreground transition-colors hover:bg-gold-light">
+              <button className="bg-primary px-5 py-3 font-sans-luxury text-[9px] uppercase tracking-wider text-primary-foreground transition-all duration-300 hover:bg-wine-light">
                 Join
               </button>
             </div>
-
-            <div className="mt-8 flex gap-4">
-              {[Instagram, Facebook, Twitter].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="flex h-10 w-10 items-center justify-center border border-border text-muted-foreground transition-all hover:border-primary hover:text-primary"
-                >
-                  <Icon className="h-4 w-4" />
-                </a>
-              ))}
-            </div>
           </div>
         </div>
+      </div>
 
-        <div className="mt-16 border-t border-border pt-8 text-center">
-          <p className="font-sans-luxury text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
+      {/* Bottom bar */}
+      <div className="border-t border-border/30">
+        <div className="container mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="font-sans-luxury text-[9px] uppercase tracking-[0.3em] text-muted-foreground">
             © 2026 Maison Noir. All rights reserved.
           </p>
+          <div className="flex gap-8">
+            {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item) => (
+              <a key={item} href="#" className="font-sans-luxury text-[9px] uppercase tracking-[0.2em] text-muted-foreground transition-colors hover:text-silver">
+                {item}
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </footer>

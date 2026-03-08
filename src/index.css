@@ -6,49 +6,53 @@
 
 @layer base {
   :root {
-    --background: 0 0% 4%;
-    --foreground: 0 0% 92%;
+    --background: 240 5% 6%;
+    --foreground: 30 10% 92%;
 
-    --card: 0 0% 7%;
-    --card-foreground: 0 0% 92%;
+    --card: 240 4% 9%;
+    --card-foreground: 30 10% 92%;
 
-    --popover: 0 0% 7%;
-    --popover-foreground: 0 0% 92%;
+    --popover: 240 4% 9%;
+    --popover-foreground: 30 10% 92%;
 
-    --primary: 43 72% 52%;
-    --primary-foreground: 0 0% 4%;
+    --primary: 345 45% 42%;
+    --primary-foreground: 30 10% 95%;
 
-    --secondary: 0 0% 12%;
-    --secondary-foreground: 0 0% 85%;
+    --secondary: 240 3% 14%;
+    --secondary-foreground: 30 8% 78%;
 
-    --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 55%;
+    --muted: 240 3% 16%;
+    --muted-foreground: 30 5% 50%;
 
-    --accent: 43 72% 52%;
-    --accent-foreground: 0 0% 4%;
+    --accent: 345 45% 42%;
+    --accent-foreground: 30 10% 95%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 0 0% 18%;
-    --input: 0 0% 18%;
-    --ring: 43 72% 52%;
+    --border: 240 3% 20%;
+    --input: 240 3% 20%;
+    --ring: 345 45% 42%;
 
     --radius: 0.25rem;
 
-    --gold: 43 72% 52%;
-    --gold-light: 43 80% 65%;
-    --gold-dark: 43 65% 38%;
-    --charcoal: 0 0% 15%;
-    --charcoal-dark: 0 0% 8%;
-    --cream: 40 30% 90%;
+    /* Brand colors */
+    --wine: 345 45% 42%;
+    --wine-light: 345 50% 55%;
+    --wine-dark: 345 40% 30%;
+    --silver: 220 10% 72%;
+    --silver-light: 220 8% 85%;
+    --silver-dark: 220 8% 55%;
+    --charcoal: 240 3% 15%;
+    --charcoal-dark: 240 4% 8%;
+    --cream: 35 25% 90%;
 
     --font-display: 'Playfair Display', serif;
     --font-body: 'Cormorant Garamond', serif;
     --font-sans: 'Montserrat', sans-serif;
 
     --shadow-luxury: 0 25px 60px -15px hsla(0, 0%, 0%, 0.6);
-    --shadow-gold: 0 10px 40px -10px hsla(43, 72%, 52%, 0.25);
+    --shadow-wine: 0 10px 40px -10px hsla(345, 45%, 42%, 0.2);
   }
 }
 
@@ -69,31 +73,44 @@
   }
 
   ::selection {
-    background: hsl(var(--gold) / 0.3);
+    background: hsl(var(--wine) / 0.3);
     color: hsl(var(--foreground));
   }
 }
 
 @layer components {
-  .text-gold-gradient {
-    background: linear-gradient(135deg, hsl(var(--gold-light)), hsl(var(--gold)), hsl(var(--gold-dark)));
+  .text-brand-gradient {
+    background: linear-gradient(135deg, hsl(var(--wine-light)), hsl(var(--wine)), hsl(var(--silver)));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
-  .bg-gold-gradient {
-    background: linear-gradient(135deg, hsl(var(--gold-dark)), hsl(var(--gold)), hsl(var(--gold-light)));
+  .text-silver-gradient {
+    background: linear-gradient(135deg, hsl(var(--silver-dark)), hsl(var(--silver-light)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 
-  .border-gold {
-    border-color: hsl(var(--gold) / 0.3);
+  .bg-brand-gradient {
+    background: linear-gradient(135deg, hsl(var(--wine-dark)), hsl(var(--wine)), hsl(var(--wine-light)));
+  }
+
+  .border-brand {
+    border-color: hsl(var(--wine) / 0.3);
   }
 
   .luxury-divider {
     width: 80px;
     height: 1px;
-    background: linear-gradient(90deg, transparent, hsl(var(--gold)), transparent);
+    background: linear-gradient(90deg, transparent, hsl(var(--wine-light)), hsl(var(--silver)), transparent);
+  }
+
+  .luxury-divider-wide {
+    width: 120px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, hsl(var(--silver-dark)), hsl(var(--silver-light)), hsl(var(--silver-dark)), transparent);
   }
 
   .parallax-section {
@@ -117,6 +134,12 @@
   .font-sans-luxury {
     font-family: var(--font-sans);
   }
+
+  .glass-card {
+    background: hsl(var(--card) / 0.6);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
 }
 
 /* Smooth scrolling */
@@ -126,7 +149,7 @@ html {
 
 /* Custom scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 4px;
 }
 
 ::-webkit-scrollbar-track {
@@ -134,10 +157,10 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: hsl(var(--gold) / 0.3);
-  border-radius: 3px;
+  background: hsl(var(--wine) / 0.4);
+  border-radius: 2px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(var(--gold) / 0.5);
+  background: hsl(var(--wine) / 0.6);
 }

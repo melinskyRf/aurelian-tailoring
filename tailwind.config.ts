@@ -47,10 +47,15 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        gold: {
-          DEFAULT: "hsl(var(--gold))",
-          light: "hsl(var(--gold-light))",
-          dark: "hsl(var(--gold-dark))",
+        wine: {
+          DEFAULT: "hsl(var(--wine))",
+          light: "hsl(var(--wine-light))",
+          dark: "hsl(var(--wine-dark))",
+        },
+        silver: {
+          DEFAULT: "hsl(var(--silver))",
+          light: "hsl(var(--silver-light))",
+          dark: "hsl(var(--silver-dark))",
         },
         charcoal: {
           DEFAULT: "hsl(var(--charcoal))",
@@ -70,7 +75,7 @@ export default {
       },
       boxShadow: {
         luxury: "var(--shadow-luxury)",
-        gold: "var(--shadow-gold)",
+        wine: "var(--shadow-wine)",
       },
       keyframes: {
         "accordion-down": {
