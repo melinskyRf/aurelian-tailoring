@@ -59,9 +59,9 @@ const CollectionsSection = () => {
             <div
               key={col.name}
               ref={(el) => { if (el) cardsRef.current[i] = el; }}
-              className="group relative cursor-pointer overflow-hidden opacity-0"
+              className="group relative cursor-pointer overflow-hidden rounded-2xl opacity-0"
             >
-              <div className="aspect-[3/4] overflow-hidden">
+              <div className="aspect-[3/4] overflow-hidden rounded-2xl">
                 <img
                   src={col.image}
                   alt={`${col.name} suit collection`}

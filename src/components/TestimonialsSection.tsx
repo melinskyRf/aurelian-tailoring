@@ -70,7 +70,7 @@ const TestimonialsSection = () => {
             <div
               key={t.name}
               ref={(el) => { if (el) cardsRef.current[i] = el; }}
-              className="glass-card p-10 opacity-0 transition-all duration-500 hover:border-primary/20 hover:shadow-wine"
+              className="glass-card rounded-2xl p-10 opacity-0 transition-all duration-500 hover:border-primary/20 hover:shadow-wine"
             >
               <div className="flex gap-1 mb-6">
                 {Array.from({ length: t.rating }).map((_, j) => (
