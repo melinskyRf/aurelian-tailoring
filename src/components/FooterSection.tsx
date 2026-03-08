@@ -59,7 +59,7 @@ const FooterSection = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-3.5 w-3.5 text-primary shrink-0" />
-                <span className="font-body text-sm text-muted-foreground">atelier@maisonnoir.com</span>
+                <span className="font-body text-sm text-muted-foreground">atelier@aurelian.com</span>
               </li>
             </ul>
           </div>
