@@ -72,11 +72,11 @@ const FooterSection = () => {
             <p className="font-body text-sm text-muted-foreground mb-5">
               Exclusive updates, private collections & event invitations.
             </p>
-            <div className="flex">
+            <div className="flex rounded-full overflow-hidden border border-border">
               <input
                 type="email"
                 placeholder="Your email"
-                className="flex-1 border border-border bg-background/50 px-4 py-3 font-sans-luxury text-[10px] tracking-wider text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none transition-colors"
+                className="flex-1 bg-background/50 px-5 py-3 font-sans-luxury text-[10px] tracking-wider text-foreground placeholder:text-muted-foreground focus:outline-none transition-colors border-none"
               />
               <button className="bg-primary px-5 py-3 font-sans-luxury text-[9px] uppercase tracking-wider text-primary-foreground transition-all duration-300 hover:bg-wine-light">
                 Join
