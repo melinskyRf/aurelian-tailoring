@@ -59,7 +59,7 @@ const CollectionsSection = () => {
             <div
               key={col.name}
               ref={(el) => { if (el) cardsRef.current[i] = el; }}
-              className="group relative cursor-pointer overflow-hidden rounded-2xl opacity-0"
+              className="group relative cursor-pointer overflow-hidden rounded-2xl opacity-0 shadow-soft transition-all duration-700 hover:shadow-hover hover:-translate-y-2"
             >
               <div className="aspect-[3/4] overflow-hidden rounded-2xl">
                 <img
