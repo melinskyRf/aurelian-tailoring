@@ -8,8 +8,8 @@ const FooterSection = () => {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <h3 className="font-display text-xl tracking-[0.2em] text-foreground mb-4">
-              MAISON <span className="text-brand-gradient font-medium">NOIR</span>
+            <h3 className="font-display text-xl tracking-[0.3em] text-foreground mb-4">
+              AURELIAN
             </h3>
             <p className="font-body text-sm leading-relaxed text-muted-foreground max-w-xs">
               Crafting exceptional suits for the modern gentleman since 1987. Where tradition meets contemporary elegance.
