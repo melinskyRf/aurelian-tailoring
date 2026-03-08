@@ -76,6 +76,9 @@ export default {
       boxShadow: {
         luxury: "var(--shadow-luxury)",
         wine: "var(--shadow-wine)",
+        soft: "var(--shadow-soft)",
+        hover: "var(--shadow-hover)",
+        glow: "var(--shadow-glow)",
       },
       keyframes: {
         "accordion-down": {
