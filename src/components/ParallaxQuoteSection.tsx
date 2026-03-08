@@ -57,7 +57,7 @@ const ParallaxQuoteSection = () => {
             <span className="text-brand-gradient not-italic font-medium">a man can wear."</span>
           </h2>
           <p className="mt-8 font-sans-luxury text-[10px] uppercase tracking-[0.4em] text-muted-foreground">
-            — Maison Noir
+            — Aurelian
           </p>
         </div>
       </div>

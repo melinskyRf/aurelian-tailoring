@@ -8,11 +8,11 @@ const FooterSection = () => {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <h3 className="font-display text-xl tracking-[0.2em] text-foreground mb-4">
-              MAISON <span className="text-brand-gradient font-medium">NOIR</span>
+            <h3 className="font-display text-xl tracking-[0.3em] text-foreground mb-4">
+              AURELIAN
             </h3>
             <p className="font-body text-sm leading-relaxed text-muted-foreground max-w-xs">
-              Crafting exceptional suits for the modern gentleman since 1987. Where tradition meets contemporary elegance.
+              Luxury bespoke tailoring for the distinguished gentleman. Crafted with precision since 1987.
             </p>
             <div className="mt-6 flex gap-3">
               {[Instagram, Facebook, Twitter].map((Icon, i) => (
@@ -59,7 +59,7 @@ const FooterSection = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-3.5 w-3.5 text-primary shrink-0" />
-                <span className="font-body text-sm text-muted-foreground">atelier@maisonnoir.com</span>
+                <span className="font-body text-sm text-muted-foreground">atelier@aurelian.com</span>
               </li>
             </ul>
           </div>
@@ -90,7 +90,7 @@ const FooterSection = () => {
       <div className="border-t border-border/30">
         <div className="container mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="font-sans-luxury text-[9px] uppercase tracking-[0.3em] text-muted-foreground">
-            © 2026 Maison Noir. All rights reserved.
+            © 2026 Aurelian. All rights reserved.
           </p>
           <div className="flex gap-8">
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item) => (
