@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Menu, X } from "lucide-react";
+import aurelianLogo from "@/assets/aurelian-logo.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
