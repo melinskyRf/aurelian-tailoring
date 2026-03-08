@@ -84,7 +84,7 @@ const NavigationBar = () => {
                 className="relative py-1 font-sans-luxury text-[11px] font-medium uppercase tracking-[0.28em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#e091a3] group"
               >
                 {item.label}
-                <span className="absolute bottom-0 left-0 h-[1px] w-0 bg-[#D4AF37] transition-all duration-300 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 h-[1px] w-0 bg-[#e091a3] transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
           </div>
