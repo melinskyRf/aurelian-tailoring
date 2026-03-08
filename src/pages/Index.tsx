@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import NavigationBar from "@/components/NavigationBar";
 import HeroSection from "@/components/HeroSection";
 import TailoringSection from "@/components/TailoringSection";
@@ -10,6 +11,10 @@ import ContactSection from "@/components/ContactSection";
 import FooterSection from "@/components/FooterSection";
 
 const Index = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="overflow-x-hidden">
       <NavigationBar />
