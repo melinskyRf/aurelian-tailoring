@@ -1,4 +1,5 @@
 import { Instagram, Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react";
+import aurelianLogo from "@/assets/aurelian-logo.png";
 
 const FooterSection = () => {
   return (
@@ -8,9 +9,7 @@ const FooterSection = () => {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <h3 className="font-display text-xl tracking-[0.3em] text-foreground mb-4">
-              AURELIAN
-            </h3>
+            <img src={aurelianLogo} alt="Aurelian" className="h-14 w-auto mb-4" />
             <p className="font-body text-sm leading-relaxed text-muted-foreground max-w-xs">
               Luxury bespoke tailoring for the distinguished gentleman. Crafted with precision since 1987.
             </p>

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Menu, X } from "lucide-react";
+import aurelianLogo from "@/assets/aurelian-logo.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -39,8 +40,8 @@ const NavigationBar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between px-6">
-        <a href="#" className="font-display text-lg tracking-[0.3em] text-foreground md:text-xl">
-          AURELIAN
+        <a href="#" className="flex items-center">
+          <img src={aurelianLogo} alt="Aurelian" className="h-10 md:h-12 w-auto" />
         </a>
 
         <div className="hidden md:flex items-center gap-12">
