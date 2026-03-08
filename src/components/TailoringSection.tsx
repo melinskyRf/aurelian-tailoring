@@ -50,12 +50,12 @@ const TailoringSection = () => {
     <section ref={sectionRef} className="relative py-32 md:py-48 overflow-hidden bg-charcoal-dark">
       <div className="container mx-auto px-6">
         <div className="grid items-center gap-16 lg:gap-24 md:grid-cols-2">
-          <div ref={imgRef} className="relative overflow-hidden opacity-0">
-            <div className="absolute -inset-1 bg-gradient-to-br from-primary/20 to-transparent rounded-sm" />
+          <div ref={imgRef} className="relative overflow-hidden rounded-2xl opacity-0">
+            <div className="absolute -inset-1 bg-gradient-to-br from-primary/20 to-transparent rounded-2xl" />
             <img
               src={tailoringImg}
               alt="Master tailor crafting a luxury suit"
-              className="relative w-full object-cover shadow-luxury"
+              className="relative w-full object-cover shadow-luxury rounded-2xl"
             />
           </div>
           <div ref={textRef} className="opacity-0">

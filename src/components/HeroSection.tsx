@@ -95,7 +95,7 @@ const HeroSection = () => {
         <a
           ref={btnRef}
           href="#collections"
-          className="mt-14 group relative inline-flex items-center gap-3 border border-primary/30 px-12 py-4 font-sans-luxury text-[10px] font-medium uppercase tracking-[0.35em] text-primary transition-all duration-600 hover:border-primary hover:bg-primary/10 opacity-0"
+          className="mt-14 group relative inline-flex items-center gap-3 border border-primary/30 rounded-full px-12 py-4 font-sans-luxury text-[10px] font-medium uppercase tracking-[0.35em] text-primary transition-all duration-600 hover:border-primary hover:bg-primary/10 opacity-0"
         >
           <span>Explore Collection</span>
           <svg className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>

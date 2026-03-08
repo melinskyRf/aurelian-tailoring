@@ -55,7 +55,7 @@ const NavigationBar = () => {
           ))}
           <a
             href="#contact"
-            className="ml-4 border border-primary/30 px-6 py-2.5 font-sans-luxury text-[9px] font-medium uppercase tracking-[0.25em] text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground"
+            className="ml-4 border border-primary/30 rounded-full px-6 py-2.5 font-sans-luxury text-[9px] font-medium uppercase tracking-[0.25em] text-primary transition-all duration-300 hover:bg-primary hover:text-primary-foreground"
           >
             Book Appointment
           </a>

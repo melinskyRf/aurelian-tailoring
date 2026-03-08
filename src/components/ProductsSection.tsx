@@ -61,17 +61,17 @@ const ProductsSection = () => {
               ref={(el) => { if (el) cardsRef.current[i] = el; }}
               className="group cursor-pointer opacity-0"
             >
-              <div className="relative aspect-[3/4] overflow-hidden mb-6">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl mb-6">
                 <img
                   src={product.image}
                   alt={product.name}
                   className="h-full w-full object-cover transition-all duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-background/0 transition-all duration-500 group-hover:bg-background/20" />
+                <div className="absolute inset-0 bg-background/0 transition-all duration-500 group-hover:bg-background/20 rounded-2xl" />
                 
                 {/* View button overlay */}
                 <div className="absolute inset-0 flex items-end justify-center pb-8 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
-                  <button className="border border-primary/50 bg-background/80 backdrop-blur-sm px-8 py-3 font-sans-luxury text-[9px] uppercase tracking-[0.3em] text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+                  <button className="rounded-full border border-primary/50 bg-background/80 backdrop-blur-sm px-8 py-3 font-sans-luxury text-[9px] uppercase tracking-[0.3em] text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
                     View Suit
                   </button>
                 </div>
