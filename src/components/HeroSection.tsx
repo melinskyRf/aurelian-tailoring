@@ -8,41 +8,34 @@ gsap.registerPlugin(ScrollTrigger);
 const HeroSection = () => {
   const sectionRef = useRef<HTMLDivElement>(null);
   const bgRef = useRef<HTMLDivElement>(null);
-  const titleRef = useRef<HTMLHeadingElement>(null);
+  const titleRef = useRef<HTMLDivElement>(null);
   const subtitleRef = useRef<HTMLParagraphElement>(null);
-  const btnRef = useRef<HTMLButtonElement>(null);
+  const btnRef = useRef<HTMLAnchorElement>(null);
   const overlayRef = useRef<HTMLDivElement>(null);
+  const dividerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Initial animations
-      gsap.fromTo(titleRef.current, 
-        { opacity: 0, y: 60 },
-        { opacity: 1, y: 0, duration: 1.4, ease: "power3.out", delay: 0.3 }
-      );
-      gsap.fromTo(subtitleRef.current,
-        { opacity: 0, y: 40 },
-        { opacity: 1, y: 0, duration: 1.2, ease: "power3.out", delay: 0.7 }
-      );
-      gsap.fromTo(btnRef.current,
-        { opacity: 0, y: 30 },
-        { opacity: 1, y: 0, duration: 1, ease: "power3.out", delay: 1.1 }
-      );
+      const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+      
+      tl.fromTo(dividerRef.current, { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 1 })
+        .fromTo(titleRef.current, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 1.2 }, "-=0.5")
+        .fromTo(subtitleRef.current, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 1 }, "-=0.6")
+        .fromTo(btnRef.current, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8 }, "-=0.4");
 
-      // Parallax on scroll
       gsap.to(bgRef.current, {
-        yPercent: 30,
-        scale: 1.1,
+        yPercent: 25,
+        scale: 1.08,
         scrollTrigger: {
           trigger: sectionRef.current,
           start: "top top",
           end: "bottom top",
-          scrub: 1,
+          scrub: 1.2,
         },
       });
 
       gsap.to(overlayRef.current, {
-        opacity: 0.9,
+        opacity: 0.85,
         scrollTrigger: {
           trigger: sectionRef.current,
           start: "top top",
@@ -51,13 +44,13 @@ const HeroSection = () => {
         },
       });
 
-      gsap.to([titleRef.current, subtitleRef.current, btnRef.current], {
-        y: -80,
+      gsap.to([titleRef.current, subtitleRef.current, btnRef.current, dividerRef.current], {
+        y: -60,
         opacity: 0,
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: "20% top",
-          end: "60% top",
+          start: "25% top",
+          end: "55% top",
           scrub: 1,
         },
       });
@@ -70,40 +63,49 @@ const HeroSection = () => {
     <section ref={sectionRef} className="relative h-screen overflow-hidden">
       <div
         ref={bgRef}
-        className="absolute inset-0 bg-cover bg-center will-change-transform"
-        style={{ backgroundImage: `url(${heroImg})` }}
-      />
-      <div ref={overlayRef} className="absolute inset-0 bg-background/60" />
-      
-      {/* Particle texture overlay */}
-      <div className="absolute inset-0 opacity-20" style={{
-        backgroundImage: 'radial-gradient(circle at 1px 1px, hsl(var(--gold) / 0.15) 1px, transparent 0)',
-        backgroundSize: '40px 40px',
-      }} />
+        className="absolute inset-0 will-change-transform"
+      >
+        <img 
+          src={heroImg} 
+          alt="Elegant man in luxury suit" 
+          className="h-full w-full object-cover object-center"
+        />
+      </div>
+      <div ref={overlayRef} className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/50 to-background/80" />
 
       <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center">
-        <div className="luxury-divider mb-8" />
-        <h1
-          ref={titleRef}
-          className="font-display text-5xl font-light tracking-[0.15em] text-foreground md:text-7xl lg:text-8xl opacity-0"
-        >
-          Elegance Tailored
-          <br />
-          <span className="text-gold-gradient font-medium italic">to Perfection</span>
-        </h1>
+        <div ref={dividerRef} className="luxury-divider-wide mb-10 opacity-0" />
+        <div ref={titleRef} className="opacity-0">
+          <p className="font-sans-luxury text-[10px] font-medium uppercase tracking-[0.5em] text-silver-light mb-6 md:text-xs">
+            Est. 1987 — New York
+          </p>
+          <h1 className="font-display text-5xl font-light tracking-[0.12em] text-foreground md:text-7xl lg:text-8xl leading-[1.1]">
+            Elegance Tailored
+          </h1>
+          <h1 className="font-display text-5xl font-medium italic tracking-[0.08em] text-brand-gradient md:text-7xl lg:text-8xl leading-[1.1] mt-2">
+            to Perfection
+          </h1>
+        </div>
         <p
           ref={subtitleRef}
-          className="mt-6 font-sans-luxury text-sm font-light uppercase tracking-[0.4em] text-muted-foreground md:text-base opacity-0"
+          className="mt-8 font-sans-luxury text-[11px] font-light uppercase tracking-[0.5em] text-silver md:text-sm opacity-0"
         >
           Premium Suits Collection
         </p>
-        <button
+        <a
           ref={btnRef}
-          className="mt-12 border border-primary/40 bg-primary/10 px-10 py-4 font-sans-luxury text-xs font-medium uppercase tracking-[0.3em] text-primary transition-all duration-500 hover:bg-primary hover:text-primary-foreground opacity-0"
+          href="#collections"
+          className="mt-14 group relative inline-flex items-center gap-3 border border-primary/30 px-12 py-4 font-sans-luxury text-[10px] font-medium uppercase tracking-[0.35em] text-primary transition-all duration-600 hover:border-primary hover:bg-primary/10 opacity-0"
         >
-          Explore Collection
-        </button>
+          <span>Explore Collection</span>
+          <svg className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
       </div>
+
+      {/* Bottom gradient fade */}
+      <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent z-10 pointer-events-none" />
     </section>
   );
 };
