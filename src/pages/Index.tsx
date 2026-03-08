@@ -6,6 +6,7 @@ import ParallaxQuoteSection from "@/components/ParallaxQuoteSection";
 import ProductsSection from "@/components/ProductsSection";
 import LuxuryParallaxSection from "@/components/LuxuryParallaxSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
+import ContactSection from "@/components/ContactSection";
 import FooterSection from "@/components/FooterSection";
 
 const Index = () => {
@@ -19,6 +20,7 @@ const Index = () => {
       <ProductsSection />
       <LuxuryParallaxSection />
       <TestimonialsSection />
+      <ContactSection />
       <FooterSection />
     </div>
   );
