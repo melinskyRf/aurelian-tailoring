@@ -59,9 +59,9 @@ const ProductsSection = () => {
             <div
               key={product.name}
               ref={(el) => { if (el) cardsRef.current[i] = el; }}
-              className="group cursor-pointer opacity-0"
+              className="group cursor-pointer opacity-0 transition-all duration-700 hover:-translate-y-2"
             >
-              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl mb-6">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-2xl mb-6 shadow-soft transition-shadow duration-700 group-hover:shadow-hover">
                 <img
                   src={product.image}
                   alt={product.name}

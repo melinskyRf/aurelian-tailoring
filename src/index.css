@@ -51,8 +51,11 @@
     --font-body: 'Cormorant Garamond', serif;
     --font-sans: 'Montserrat', sans-serif;
 
-    --shadow-luxury: 0 25px 60px -15px hsla(0, 0%, 0%, 0.6);
-    --shadow-wine: 0 10px 40px -10px hsla(345, 45%, 42%, 0.2);
+    --shadow-luxury: 0 25px 60px -15px hsla(0, 0%, 0%, 0.5);
+    --shadow-wine: 0 12px 40px -8px hsla(345, 45%, 42%, 0.2);
+    --shadow-soft: 0 8px 30px -6px hsla(0, 0%, 0%, 0.25);
+    --shadow-hover: 0 20px 50px -12px hsla(345, 45%, 42%, 0.25), 0 8px 20px -6px hsla(0, 0%, 0%, 0.2);
+    --shadow-glow: 0 0 25px hsla(345, 45%, 42%, 0.12), 0 15px 40px -10px hsla(0, 0%, 0%, 0.3);
   }
 }
 
