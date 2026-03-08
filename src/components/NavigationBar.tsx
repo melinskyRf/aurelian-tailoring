@@ -58,12 +58,12 @@ const NavigationBar = () => {
     <>
       <nav
         ref={navRef}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 opacity-0 ${
+            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 opacity-0 ${
           scrolled
-            ? "bg-[#010101]/95 backdrop-blur-xl py-3 shadow-[0_2px_20px_rgba(212,175,55,0.06)]"
+            ? "bg-[#010101]/95 backdrop-blur-xl py-3 shadow-[0_2px_20px_rgba(180,100,120,0.06)]"
             : "bg-transparent py-5"
         }`}
-        style={{ borderBottom: scrolled ? "1px solid rgba(212,175,55,0.12)" : "none" }}
+        style={{ borderBottom: scrolled ? "1px solid rgba(180,100,120,0.12)" : "none" }}
       >
         <div className="container mx-auto flex items-center justify-between px-6">
           {/* Left — Logo */}
@@ -81,10 +81,10 @@ const NavigationBar = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="relative py-1 font-sans-luxury text-[11px] font-medium uppercase tracking-[0.28em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#D4AF37] group"
+                className="relative py-1 font-sans-luxury text-[11px] font-medium uppercase tracking-[0.28em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#e091a3] group"
               >
                 {item.label}
-                <span className="absolute bottom-0 left-0 h-[1px] w-0 bg-[#D4AF37] transition-all duration-300 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 h-[1px] w-0 bg-[#e091a3] transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
           </div>
@@ -93,14 +93,14 @@ const NavigationBar = () => {
           <div className="flex items-center gap-4">
             <a
               href="#contact"
-              className="hidden md:inline-flex border border-[#D4AF37]/50 rounded-none px-7 py-2.5 font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4AF37] transition-all duration-400 hover:bg-[#D4AF37] hover:text-[#010101] hover:border-[#D4AF37]"
+              className="hidden md:inline-flex border border-[#e091a3]/50 rounded-none px-7 py-2.5 font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.25em] text-[#e091a3] transition-all duration-400 hover:bg-[#e091a3] hover:text-[#010101] hover:border-[#e091a3]"
             >
               Book a Fitting
             </a>
 
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="lg:hidden p-2 text-[#D4AF37] transition-colors duration-300 hover:text-[#e8cc6e]"
+              className="lg:hidden p-2 text-[#e091a3] transition-colors duration-300 hover:text-[#f0b8c6]"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
             >
               {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -122,7 +122,7 @@ const NavigationBar = () => {
               key={item.label}
               href={item.href}
               onClick={() => setMobileOpen(false)}
-              className="mobile-nav-link font-display text-2xl sm:text-3xl uppercase tracking-[0.2em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#D4AF37] opacity-0"
+              className="mobile-nav-link font-display text-2xl sm:text-3xl uppercase tracking-[0.2em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#e091a3] opacity-0"
             >
               {item.label}
             </a>
@@ -133,7 +133,7 @@ const NavigationBar = () => {
           <a
             href="#contact"
             onClick={() => setMobileOpen(false)}
-            className="mt-4 border border-[#D4AF37]/50 px-10 py-3 font-sans-luxury text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D4AF37] transition-all duration-400 hover:bg-[#D4AF37] hover:text-[#010101] hover:border-[#D4AF37]"
+            className="mt-4 border border-[#e091a3]/50 px-10 py-3 font-sans-luxury text-[11px] font-semibold uppercase tracking-[0.25em] text-[#e091a3] transition-all duration-400 hover:bg-[#e091a3] hover:text-[#010101] hover:border-[#e091a3]"
           >
             Book a Fitting
           </a>
