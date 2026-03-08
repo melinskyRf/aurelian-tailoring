@@ -19,7 +19,7 @@ const FooterSection = () => {
                 <a
                   key={i}
                   href="#"
-                  className="flex h-9 w-9 items-center justify-center border border-border/50 text-muted-foreground transition-all duration-300 hover:border-primary/50 hover:text-primary"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-border/50 text-muted-foreground transition-all duration-300 hover:border-primary/50 hover:text-primary"
                 >
                   <Icon className="h-3.5 w-3.5" />
                 </a>
