@@ -10,8 +10,11 @@ import ContactSection from "@/components/ContactSection";
 import FooterSection from "@/components/FooterSection";
 
 const Index = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
-    <div className="overflow-x-hidden">
       <NavigationBar />
       <HeroSection />
       <TailoringSection />
