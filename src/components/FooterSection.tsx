@@ -12,7 +12,7 @@ const FooterSection = () => {
               AURELIAN
             </h3>
             <p className="font-body text-sm leading-relaxed text-muted-foreground max-w-xs">
-              Crafting exceptional suits for the modern gentleman since 1987. Where tradition meets contemporary elegance.
+              Luxury bespoke tailoring for the distinguished gentleman. Crafted with precision since 1987.
             </p>
             <div className="mt-6 flex gap-3">
               {[Instagram, Facebook, Twitter].map((Icon, i) => (
