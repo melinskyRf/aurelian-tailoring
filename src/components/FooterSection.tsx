@@ -1,4 +1,5 @@
 import { Instagram, Facebook, Twitter, MapPin, Phone, Mail } from "lucide-react";
+import aurelianLogo from "@/assets/aurelian-logo.png";
 
 const FooterSection = () => {
   return (
