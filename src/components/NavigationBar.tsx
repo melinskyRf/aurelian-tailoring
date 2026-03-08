@@ -133,7 +133,7 @@ const NavigationBar = () => {
           <a
             href="#contact"
             onClick={() => setMobileOpen(false)}
-            className="mt-4 border border-[#D4AF37]/50 px-10 py-3 font-sans-luxury text-[11px] font-semibold uppercase tracking-[0.25em] text-[#D4AF37] transition-all duration-400 hover:bg-[#D4AF37] hover:text-[#010101] hover:border-[#D4AF37]"
+            className="mt-4 border border-[#e091a3]/50 px-10 py-3 font-sans-luxury text-[11px] font-semibold uppercase tracking-[0.25em] text-[#e091a3] transition-all duration-400 hover:bg-[#e091a3] hover:text-[#010101] hover:border-[#e091a3]"
           >
             Book a Fitting
           </a>
