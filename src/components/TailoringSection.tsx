@@ -60,7 +60,7 @@ const TailoringSection = () => {
           </div>
           <div ref={textRef} className="opacity-0">
             <p className="font-sans-luxury text-[10px] font-semibold uppercase tracking-[0.5em] text-primary mb-4">
-              The Art of Tailoring
+              The Aurelian Craft
             </p>
             <div ref={lineRef} className="luxury-divider-wide mb-10 origin-left" />
             <h2 className="font-display text-3xl font-light leading-[1.2] tracking-wide text-foreground md:text-5xl">
@@ -69,11 +69,12 @@ const TailoringSection = () => {
               <span className="italic text-brand-gradient">Meets Mastery</span>
             </h2>
             <p className="mt-8 font-body text-lg leading-relaxed text-secondary-foreground md:text-xl max-w-md">
-              Each suit is meticulously handcrafted by master artisans with decades of experience, 
-              using only the finest fabrics sourced from the world's most prestigious mills.
+              Every Aurelian suit begins with a personal consultation — understanding your silhouette, 
+              your style and your story. Our master artisans then bring your vision to life 
+              using the finest fabrics from Italy, England and Japan.
             </p>
             <p className="mt-4 font-body text-lg leading-relaxed text-muted-foreground md:text-xl max-w-md">
-              Every stitch tells a story of dedication to perfection.
+              Over 80 hours of handwork. 40 precise measurements. One flawless result.
             </p>
             <a
               href="#"
