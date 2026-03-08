@@ -58,12 +58,12 @@ const NavigationBar = () => {
     <>
       <nav
         ref={navRef}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 opacity-0 ${
+            className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 opacity-0 ${
           scrolled
-            ? "bg-[#010101]/95 backdrop-blur-xl py-3 shadow-[0_2px_20px_rgba(212,175,55,0.06)]"
+            ? "bg-[#010101]/95 backdrop-blur-xl py-3 shadow-[0_2px_20px_rgba(180,100,120,0.06)]"
             : "bg-transparent py-5"
         }`}
-        style={{ borderBottom: scrolled ? "1px solid rgba(212,175,55,0.12)" : "none" }}
+        style={{ borderBottom: scrolled ? "1px solid rgba(180,100,120,0.12)" : "none" }}
       >
         <div className="container mx-auto flex items-center justify-between px-6">
           {/* Left — Logo */}
