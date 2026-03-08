@@ -1,6 +1,6 @@
+import { useEffect } from "react";
 import NavigationBar from "@/components/NavigationBar";
 import HeroSection from "@/components/HeroSection";
-import TailoringSection from "@/components/TailoringSection";
 import CollectionsSection from "@/components/CollectionsSection";
 import ParallaxQuoteSection from "@/components/ParallaxQuoteSection";
 import ProductsSection from "@/components/ProductsSection";
