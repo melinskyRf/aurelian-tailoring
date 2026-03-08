@@ -200,7 +200,7 @@ const ContactSection = () => {
               {[
                 { icon: MapPin, label: "Address", value: "745 Fifth Avenue, New York, NY 10151" },
                 { icon: Phone, label: "Phone", value: "+1 (212) 555-0187" },
-                { icon: Mail, label: "Email", value: "atelier@maisonnoir.com" },
+                { icon: Mail, label: "Email", value: "atelier@aurelian.com" },
                 { icon: Clock, label: "Hours", value: "Mon – Sat: 10AM – 7PM" },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-4 group">

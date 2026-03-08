@@ -90,7 +90,7 @@ const FooterSection = () => {
       <div className="border-t border-border/30">
         <div className="container mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="font-sans-luxury text-[9px] uppercase tracking-[0.3em] text-muted-foreground">
-            © 2026 Maison Noir. All rights reserved.
+            © 2026 Aurelian. All rights reserved.
           </p>
           <div className="flex gap-8">
             {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item) => (
