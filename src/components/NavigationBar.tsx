@@ -100,7 +100,7 @@ const NavigationBar = () => {
 
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="lg:hidden p-2 text-[#D4AF37] transition-colors duration-300 hover:text-[#e8cc6e]"
+              className="lg:hidden p-2 text-[#e091a3] transition-colors duration-300 hover:text-[#f0b8c6]"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
             >
               {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
