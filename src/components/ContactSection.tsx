@@ -68,7 +68,7 @@ const ContactSection = () => {
             Book Your <span className="italic text-brand-gradient">Appointment</span>
           </h2>
           <p className="mt-6 font-body text-lg text-muted-foreground max-w-lg mx-auto">
-            Visit our atelier for a private consultation with our master tailors.
+            Visit the Aurelian atelier for a private consultation with our master tailors.
           </p>
         </div>
 
