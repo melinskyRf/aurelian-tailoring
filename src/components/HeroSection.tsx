@@ -76,8 +76,11 @@ const HeroSection = () => {
       <div className="relative z-10 flex h-full flex-col items-center justify-center px-6 text-center">
         <div ref={dividerRef} className="luxury-divider-wide mb-10 opacity-0" />
         <div ref={titleRef} className="opacity-0">
-          <p className="font-sans-luxury text-[10px] font-medium uppercase tracking-[0.5em] text-silver-light mb-6 md:text-xs">
-            Est. 1987 — New York
+          <p className="font-sans-luxury text-[10px] font-medium uppercase tracking-[0.5em] text-silver-light mb-4 md:text-xs">
+            Aurelian — Est. 1987
+          </p>
+          <p className="font-sans-luxury text-[9px] font-light uppercase tracking-[0.6em] text-silver/50 mb-8">
+            Bespoke Tailoring · New York
           </p>
           <h1 className="font-display text-5xl font-light tracking-[0.12em] text-foreground md:text-7xl lg:text-8xl leading-[1.1]">
             Elegance Tailored
@@ -90,18 +93,25 @@ const HeroSection = () => {
           ref={subtitleRef}
           className="mt-8 font-sans-luxury text-[11px] font-light uppercase tracking-[0.5em] text-silver md:text-sm opacity-0"
         >
-          Premium Suits Collection
+          Luxury Bespoke Suits Collection
         </p>
-        <a
-          ref={btnRef}
-          href="#collections"
-          className="mt-14 group relative inline-flex items-center gap-3 border border-primary/30 rounded-full px-12 py-4 font-sans-luxury text-[10px] font-medium uppercase tracking-[0.35em] text-primary transition-all duration-600 hover:border-primary hover:bg-primary/10 opacity-0"
-        >
-          <span>Explore Collection</span>
-          <svg className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-          </svg>
-        </a>
+        <div className="mt-14 flex flex-col sm:flex-row gap-4 items-center opacity-0" ref={btnRef}>
+          <a
+            href="#collections"
+            className="group relative inline-flex items-center gap-3 rounded-full bg-primary px-12 py-4 font-sans-luxury text-[10px] font-medium uppercase tracking-[0.35em] text-primary-foreground shadow-soft transition-all duration-500 hover:shadow-hover hover:bg-wine-light"
+          >
+            <span>Explore Collection</span>
+            <svg className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+          <a
+            href="#contact"
+            className="group inline-flex items-center gap-3 rounded-full border border-silver/20 px-10 py-4 font-sans-luxury text-[10px] font-medium uppercase tracking-[0.35em] text-silver transition-all duration-500 hover:border-silver/50 hover:text-foreground"
+          >
+            Book Appointment
+          </a>
+        </div>
       </div>
 
       {/* Bottom gradient fade */}
