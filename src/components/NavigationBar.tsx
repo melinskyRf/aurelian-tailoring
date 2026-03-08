@@ -122,7 +122,7 @@ const NavigationBar = () => {
               key={item.label}
               href={item.href}
               onClick={() => setMobileOpen(false)}
-              className="mobile-nav-link font-display text-2xl sm:text-3xl uppercase tracking-[0.2em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#D4AF37] opacity-0"
+              className="mobile-nav-link font-display text-2xl sm:text-3xl uppercase tracking-[0.2em] text-[#e0e0e0] transition-colors duration-300 hover:text-[#e091a3] opacity-0"
             >
               {item.label}
             </a>
